@@ -1,0 +1,10 @@
+/* Small screens: stack the form fields vertically */
+@media (max-width: 600px) {
+  body { padding: 12px; }
+
+  .task-form { flex-direction: column; align-items: stretch; }
+
+  .task { flex-wrap: wrap; }
+
+  .actions { width: 100%; justify-content: flex-end; }
+}
